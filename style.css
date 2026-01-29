@@ -1,0 +1,49 @@
+
+.container{
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 8px 8px 8px rgb(209, 173, 123);
+    width: 350px;
+    height: 450px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px  ;
+    margin-left: 500px;
+    background-color: rgb(214, 195, 169);
+}
+.log{
+    font-size: large;
+ 
+
+
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+    
+  
+}
+input{
+    width: 200px;
+     height: 20px;
+     font-size: large;
+      border-radius: 5px;
+}
+#box{
+    width: 30px;
+}
+button{
+    width: 200px;
+     height: 35px;
+     font-size: large;
+     background-color: rgb(68, 68, 202);
+     border-radius: 15px;
+    
+     
+}
+#sign{
+   text-decoration: none;
+    color: black;
+    font-weight: bolder;
+}
